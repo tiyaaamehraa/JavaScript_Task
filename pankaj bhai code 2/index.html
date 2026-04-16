@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event_pr</title>
+
+    <style>
+        .main {
+
+            display: flex;
+            height: 550px;
+            padding: 3px;
+            margin: 5px;
+            border: 2px solid black;
+            background-color: bisque;
+
+        }
+
+        .left {
+            flex: 1;
+            border: 2px solid black;
+            border-radius: 5px;
+            background-color: #2f7164;
+
+        }
+
+        .right {
+            flex: 4;
+            border: 2px solid black;
+            margin: 2px;
+            border-radius: 5px;
+            background-color: #d2a0c5f0;
+        }
+        #text{
+
+            justify-content: center;
+            align-items: center;
+            margin: 10px;
+
+        }
+
+        legend {
+            text-align: center;
+        }
+
+        button {
+            background-color: red;
+            /* width: 100px; */
+            display: flex;
+            margin: auto;
+            padding: 2px;
+            border-radius: 5px;
+            /* cursor: pointer; */
+        }
+
+        .conatainer-item {
+            border: 2px solid #27c544;
+            margin: 3px;
+            margin-top: 29px;
+            margin-bottom: 29px;
+            border-radius: 9px;
+        }
+
+        .one-widget {
+
+            margin: 5px;
+        }
+
+        .btn-2 {
+
+            width: 45px;
+            cursor: pointer;
+        }
+
+        .btn {
+
+            width: 26px;
+            cursor: pointer;
+        }
+        .btn-3{
+            height: 31px;
+            width: 72px;
+            cursor: pointer;
+            text-align: center;
+            justify-content: center;
+            margin: auto;
+        }
+        fieldset{
+            margin: 5px;
+            border-radius: 20px;
+            border-color: #432078;
+            display: flex;
+            flex-direction: column;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="left">
+
+            <fieldset>
+                <legend>Write text here</legend>
+                <textarea id="text"></textarea>
+                <button>
+                    <legend>change color</legend><input class="btn" type="color">
+                </button>
+            </fieldset>
+            <div class="conatainer-item">
+
+                <fieldset class="one-widget">
+                    <legend>change font size</legend>
+                    <button>
+                        for changing font size
+                        <select class="btn-2"></select>
+                    </button>
+
+                </fieldset>
+
+                <fieldset class="two-widget">
+                    <legend>print right window</legend>
+                    <button class="btn-3">
+                       <b>print</b> 
+                    </button>
+
+                </fieldset>
+            </div>
+        </div>
+        
+        <div class="right">Your Type text will appear here !!!!</div>
+    </div>
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+            let inputText = document.querySelector("textarea")
+            let displaytext = document.querySelector(".right")
+            let button = document.querySelector(".btn")
+            let fontButton = document.querySelector(".btn-2")
+            let printButton= document.querySelector(".btn-3")
+
+            // code for render text on right window
+
+            inputText.addEventListener("input", () => {
+
+                // displaytext[0].innerHTML= inputtext.value;
+                displaytext.innerHTML = inputText.value
+            })
+
+            // code for change color of text of right window
+
+            button.addEventListener("input", () => {
+                displaytext.style.color = button.value
+            })
+
+            // code for change font size which is showing on right window
+
+
+            
+            var a = 10;
+            for (a; a <= 50; a++) {
+                fontButton.innerHTML+= `<option>${a}</option>`;
+            }
+
+            fontButton.addEventListener("change", () => {
+                displaytext.style.fontSize = `${fontButton.value}px`;
+            });
+
+            // code for printing txt of right window
+
+            printButton.addEventListener("click",()=>{
+
+                let data=displaytext.innerHTML;
+                document.write(data);
+                window.print();
+            })
+
+        })
+
+    </script>
+</body>
+
+</html>

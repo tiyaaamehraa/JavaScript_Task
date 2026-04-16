@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg,rgb(244, 115, 203),rgb(245, 134, 203),rgb(222, 144, 222), rgb(130, 130, 209), rgb(162, 162, 235),rgb(79, 79, 239));
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+     box-shadow: 0px 0px 7px 3px rgb(20, 19, 19);
+     
+}
+
+.to-do-app{
+    width: 80%;
+    max-width: 540px;
+    background-color: white;
+    max-width: 100px auto;
+    padding: 100px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 4px 3px rgb(237, 141, 220);
+   
+    background-color: #cce9ef;
+    
+}
+
+.to-do-app h2{
+    color: #002765;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    background-color: #f8fbfd;
+    padding: 7px;
+    border-radius: 5px;
+    box-shadow: 1px 2px 2px 2px rgb(218, 235, 246);
+   
+    margin-bottom: 50px;
+} 
+
+.to-do-app h2 i{
+    width: 30px;
+    margin-left: 15px;
+}
+
+.row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(150deg,rgb(236, 233, 233),rgb(232, 229, 229),rgb(203, 194, 194));
+    border-radius: 30px;
+    height: 40px;
+    padding: 20px;
+    box-shadow: 0px 0px 7px 3px rgb(227, 218, 218);
+}
+input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent; 
+}
+button{
+     border: none;
+    outline: none;
+    padding: 7px 20px ;
+    padding-bottom: 5px;
+    background: linear-gradient(orange,orangered);
+    border-radius: 40px;
+    margin-bottom: 2px;
+    font-size: 15px;
+    cursor: pointer;
+}
+ul li{
+    list-style: none;
+    font-size: 17px;
+    padding: 18px 100px 10px 40px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+}
+ul li::before{
+    content: '';
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-image: url(unchecked1.jpg);
+    background-color: white;
+   
+   
+    background-size: cover;
+    background-position: center;
+    top: 15px;
+    left: 8px;
+}
+
+ul li.checked{
+   color: #40a839;
+   text-decoration: line-through; 
+}
+
+ul li.checked::before{
+    background-image: url(c6.webp);
+}

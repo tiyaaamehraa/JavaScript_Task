@@ -1,0 +1,95 @@
+*{
+    margin: 0px auto;
+    padding: 0px;
+    box-sizing: border-box;
+}
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+body{
+    height: 100vh;
+    background-color: rgb(58, 73, 81);
+}
+.sidebar .text{
+    font-size: 16px;
+    font-weight: 500px;
+    color: chartreuse;
+} 
+ .sidebar .image{
+    min-width: 60px;
+    display: flex;
+    align-items: center;
+ }
+
+.sidebar{
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    height: 100%;
+    width: 300px;
+    padding: 10px 14px;
+    background-color: rgb(68, 133, 138);
+}
+.sidebar li{
+    height: 50px;
+    background-color: rgb(97, 88, 107);
+    margin-top:10px ;
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+.sidebar li .icon{
+     display: flex;
+    align-items: center;
+    
+    min-width: 60px;
+    font-size: 20px;
+}
+.sidebar li .icon , .sidebar li .text{
+    color:crimson;
+    align-items: center;
+
+}
+.sidebar .image-text img{
+    padding: 10px;
+    width: 40px;
+    height: auto;
+    /* border: 2px solid seagreen; */
+    border-radius: 50%;
+}
+.sidebar header .image-text{
+    display: flex;
+    align-items: center;
+}
+header .image-text .header-text{
+    display: flex;
+    flex-direction: column;
+    color: rgb(244, 239, 239); 
+}
+.name {
+    font-weight: 900;
+}
+.sidebar header .toggle{
+    position: absolute;
+    top: 50%;
+    LE
+    transform: translateY(-50%);
+}
+.sidebar .search-box{
+    background-color: gold;
+}
+.search-box input{
+    height: 100%;
+    width: 100%;
+    outline: none;
+    border-radius: 20px;
+}
+.sidebar li a{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    border-radius: 20px;
+}
+.sidebar li:hover{
+    background-color: rgb(220, 213, 232)  mmmmmmmmmm;
+    text-align: center;
+}

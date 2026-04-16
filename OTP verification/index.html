@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTP verification</title>
+    <style>
+    @import url(style.css);
+    @import url(https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css);
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+         <i class="fa-duotone fa-solid fa-square-check"></i>   
+        </header>
+        <h1>Enter OTP Code</h1>
+        <div class="captchaa">OTP:<span id="gcap">Captcha</span> <button class="b"type="button" onclick="generateCaptcha()" ><i class="fa-solid fa-rotate" aria-hidden="true"></i></button></div>
+        <section id="otp">
+            <input type="text" maxlength="1" autofocus>
+            <input type="text" maxlength="1">
+            <input type="text" maxlength="1">
+            <input type="text" maxlength="1">
+            <input type="text" maxlength="1">
+        </section>
+        <button type="button" class="button">Verify OTP</button>
+    </div>
+
+    
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>

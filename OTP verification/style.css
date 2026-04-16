@@ -1,0 +1,79 @@
+*{
+    margin: 0px auto;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(45deg, blue,skyblue);
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center ;
+}
+.container{
+    /* height: ;
+    width: ; */
+    background-color: rgb(237, 246, 253);
+    padding: 30px 65px;
+    border-radius: 10px;
+    border: 1px sloid rgb(0, 0, 0);
+    box-shadow: 1px 1px 10px rgb(138, 134, 134);
+}
+.container header i{
+     /* background-color: rgb(100, 210, 232); */
+     background: linear-gradient(rgb(88, 147, 174),rgb(162, 221, 244),rgb(88, 147, 174));
+     border: 1px solid rgb(178, 174, 174);
+     height: 25px;
+     width: 25px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     border-radius: 5px;
+     box-shadow: 0px 1px 10px rgb(88, 181, 200);
+}
+input{
+    height: 40px;
+    width: 35px;
+    padding: 10px;
+    /* margin-bottom: 10px; */
+}
+.captchaa{
+    padding-bottom: 10px;
+    text-align: left;
+}
+
+span{
+    padding-left: 8px;
+}
+.b{
+    margin-left: 3px;
+}
+h1{
+   margin-top: 10px; 
+   margin-bottom: 15px;
+}
+.button{
+    padding: 5px 10px;
+    border-radius: 5px;
+    background: linear-gradient(rgb(22, 22, 234),rgb(9, 105, 143));
+    /* background-color: blue; */
+    color: antiquewhite;
+    margin-top: 10px;
+}
+section{
+    /* background-color: rgb(183, 223, 244); */
+    /* background: linear-gradient(rgb(158, 206, 225),rgb(211, 233, 241)); */
+    /* box-shadow: 0px 1px 10px rgb(166, 230, 243); */
+    padding: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 7px;
+    border: 1px solid rgb(178, 174, 174);
+    background: linear-gradient(rgb(88, 147, 174),rgb(162, 221, 244),rgb(88, 147, 174));
+     box-shadow: 0px 1px 10px rgb(88, 181, 200);
+
+
+}
